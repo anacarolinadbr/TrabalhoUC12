@@ -1,0 +1,29 @@
+/* index.css */
+/* Importa o Tailwind inteiro */
+@import "tailwindcss";
+
+/* Define o "sistema de design" do projeto — nossas próprias cores e fontes,
+   que passam a existir como classes do Tailwind (ex: bg-terracota, font-display) */
+@theme {
+ 
+    --color-fundo-base: #EAE3D2;
+    --color-fundo-elevado: #DDD2B7;
+    --color-fundoescuro: #1d1c19;
+
+    --color-texto: #201D18;
+    --color-texto-secundario: #6B6354;
+    --color-textoBranco: #e3dfd4;
+
+    --color-amarelo: #F2C11A;
+    --color-vermelho: #FF5A45;
+
+    --font-display: "Anton", sans-serif;
+    --font-body: "Sora", sans-serif;
+
+}
+
+body{
+    background: var(--color-fundo-base);
+    color: var(--color-texto);
+    font-family: var(--font-body);
+}
